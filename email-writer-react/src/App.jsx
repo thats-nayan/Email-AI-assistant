@@ -40,7 +40,7 @@ export default function EmailAssistant() {
 
   return (
     <>
-    <Toaster position="bottom-center" reverseOrder={false} />
+    <Toaster position="top-center" reverseOrder={false} />
     <Container maxWidth="md" sx={{ mt: 5, mb: 5 }}>
       {/* Header */}
       <Box

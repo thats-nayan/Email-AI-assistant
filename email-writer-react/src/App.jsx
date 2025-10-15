@@ -14,7 +14,7 @@ import {
 } from "@mui/material";
 import toast, { Toaster } from "react-hot-toast";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
-import axios from "axios";
+import api from "./api";
 
 export default function EmailAssistant() {
   const [emailContent, setEmailContent] = useState("");
@@ -28,8 +28,7 @@ export default function EmailAssistant() {
 
   const generateReply = async () => {
     try {
-      const response = await axios.post(
-        "http://localhost:8080/api/email/generateReply",
+      const response = await api.post("api/email/generateReply",
         { emailContent, tone }
       );
       setReply(response.data);
